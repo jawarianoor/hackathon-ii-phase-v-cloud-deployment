@@ -3,7 +3,7 @@
 🔎 Judge Quick View
 
 Live Frontend (Azure AKS Deployment):
-👉 http://20.204.202.125/
+👉 https://shorturl.at/N5AOc
 
 Backend: FastAPI on Azure Kubernetes Service (AKS)
 Database: Neon PostgreSQL (SSL enabled)
